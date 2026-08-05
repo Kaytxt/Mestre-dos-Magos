@@ -1,0 +1,14 @@
+# Variáveis de ambiente (contém chaves de API)
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema
+.DS_Store

@@ -1,0 +1,95 @@
+{
+  "classes": [
+    {
+      "nome": "Guerreiro",
+      "dado_de_vida": "d10",
+      "habilidade_primaria": "Força ou Destreza",
+      "proficiencia_resistencia": ["Força", "Constituição"],
+      "descricao": "Um mestre do combate marcial, perito com uma vasta variedade de armas e armaduras."
+    },
+    {
+      "nome": "Mago",
+      "dado_de_vida": "d6",
+      "habilidade_primaria": "Inteligência",
+      "proficiencia_resistencia": ["Inteligência", "Sabedoria"],
+      "descricao": "Um usuário de magia acadêmico capaz de alterar a realidade, focado em feitiços poderosos de área e utilidade."
+    },
+    {
+      "nome": "Ladino",
+      "dado_de_vida": "d8",
+      "habilidade_primaria": "Destreza",
+      "proficiencia_resistencia": ["Destreza", "Inteligência"],
+      "descricao": "Um trapaceiro que utiliza furtividade e astúcia para superar obstáculos e inimigos, especialista em ataques furtivos."
+    },
+    {
+      "nome": "Clérigo",
+      "dado_de_vida": "d8",
+      "habilidade_primaria": "Sabedoria",
+      "proficiencia_resistencia": ["Sabedoria", "Carisma"],
+      "descricao": "Um campeão sacerdotal que empunha magia divina a serviço de um poder maior, combinando cura e suporte com capacidades de combate."
+    },
+    {
+      "nome": "Bárbaro",
+      "dado_de_vida": "d12",
+      "habilidade_primaria": "Força",
+      "proficiencia_resistencia": ["Força", "Constituição"],
+      "descricao": "Um guerreiro brutal que utiliza a fúria como força motriz no combate corpo a corpo, suportando muito dano."
+    },
+    {
+      "nome": "Artífice",
+      "dado_de_vida": "d8",
+      "habilidade_primaria": "Inteligência",
+      "proficiencia_resistencia": ["Constituição", "Inteligência"],
+      "descricao": "Mestres da invenção que utilizam engenhosidade e ferramentas para canalizar magia, criar engenhocas e infundir itens comuns com poder mágico. (Introduzido no Caldeirão de Tasha)."
+    },
+    {
+      "nome": "Bardo",
+      "dado_de_vida": "d8",
+      "habilidade_primaria": "Carisma",
+      "proficiencia_resistencia": ["Destreza", "Carisma"],
+      "descricao": "Um performático que canaliza magia através da música, palavras e movimento, versátil em combate, cura e suporte via Inspiração de Bardo."
+    },
+    {
+      "nome": "Druida",
+      "dado_de_vida": "d8",
+      "habilidade_primaria": "Sabedoria",
+      "proficiencia_resistencia": ["Inteligência", "Sabedoria"],
+      "descricao": "Um guardião da natureza que empunha magia primordial e pode transformar-se em animais através da Forma Selvagem."
+    },
+    {
+      "nome": "Monge",
+      "dado_de_vida": "d8",
+      "habilidade_primaria": "Destreza e Sabedoria",
+      "proficiencia_resistencia": ["Força", "Destreza"],
+      "descricao": "Um mestre das artes marciais que canaliza energia interior (Ki) para golpes rápidos, defesa sem armadura e movimentos sobre-humanos."
+    },
+    {
+      "nome": "Paladino",
+      "dado_de_vida": "d10",
+      "habilidade_primaria": "Força e Carisma",
+      "proficiencia_resistencia": ["Sabedoria", "Carisma"],
+      "descricao": "Um guerreiro sagrado ligado por um juramento, combinando combate marcial com magia divina e a habilidade de Impor as Mãos para curar."
+    },
+    {
+      "nome": "Patrulheiro",
+      "dado_de_vida": "d10",
+      "habilidade_primaria": "Destreza e Sabedoria",
+      "proficiencia_resistencia": ["Força", "Destreza"],
+      "descricao": "Um guerreiro que usa magia para combater ameaças nas fronteiras da civilização, especialista em rastreamento e sobrevivência."
+    },
+    {
+      "nome": "Feiticeiro",
+      "dado_de_vida": "d6",
+      "habilidade_primaria": "Carisma",
+      "proficiencia_resistencia": ["Constituição", "Carisma"],
+      "descricao": "Um conjurador que extrai poder mágico inato de uma linhagem ou evento sobrenatural, moldando feitiços com Pontos de Feitiçaria."
+    },
+    {
+      "nome": "Bruxo",
+      "dado_de_vida": "d8",
+      "habilidade_primaria": "Carisma",
+      "proficiencia_resistencia": ["Sabedoria", "Carisma"],
+      "descricao": "Um usuário de magia que firmou um pacto com uma entidade extraplanar poderosa em troca de poder mágico concedido."
+    }
+  ]
+}
